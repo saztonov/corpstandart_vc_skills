@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-files-presigned-s3"
+  short_description: "Use for S3-compatible file upload/download: upload sessions, presigned URLs, object keys, file records, processing jobs,"
+policy:
+  allow_implicit_invocation: true

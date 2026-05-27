@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-docs-runbooks"
+  short_description: "Use when changing behavior, env, deployment, auth, DB, files, email, or observability: update README, runbooks, env docs"
+policy:
+  allow_implicit_invocation: true

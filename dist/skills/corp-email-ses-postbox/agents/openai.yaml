@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-email-ses-postbox"
+  short_description: "Use for transactional email: Amazon SES as primary provider, Yandex Postbox as allowed alternative, templates, audit, bo"
+policy:
+  allow_implicit_invocation: true

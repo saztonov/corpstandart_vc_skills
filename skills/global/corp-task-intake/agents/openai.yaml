@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-task-intake"
+  short_description: "Use at the start of any coding task to inspect project structure, detect stack, classify risk, and choose relevant corpo"
+policy:
+  allow_implicit_invocation: true

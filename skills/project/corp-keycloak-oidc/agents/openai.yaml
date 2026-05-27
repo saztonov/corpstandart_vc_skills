@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-keycloak-oidc"
+  short_description: "Use when integrating a portal with Keycloak/OIDC: redirect login, callback, JWT verification, roles, feature flags, and "
+policy:
+  allow_implicit_invocation: true

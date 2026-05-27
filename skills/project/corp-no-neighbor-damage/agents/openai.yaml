@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-no-neighbor-damage"
+  short_description: "Use when changing deployment/runtime on shared VM: ensure a portal deploy cannot affect neighboring portals or Keycloak."
+policy:
+  allow_implicit_invocation: true

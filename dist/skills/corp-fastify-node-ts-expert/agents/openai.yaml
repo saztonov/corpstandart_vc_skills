@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-fastify-node-ts-expert"
+  short_description: "Use as a wrapper for external Fastify/Node/TypeScript expert skills; corporate standards override external advice."
+policy:
+  allow_implicit_invocation: true

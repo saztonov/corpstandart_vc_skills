@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-testing"
+  short_description: "Use to choose and write the right tests: unit, integration, auth, migration, contract, Playwright E2E, smoke, and regres"
+policy:
+  allow_implicit_invocation: true

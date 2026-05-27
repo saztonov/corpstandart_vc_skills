@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-postgres-zero-downtime"
+  short_description: "Use for production PostgreSQL schema changes requiring rolling-deploy compatibility, concurrent indexes, batch backfills"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-deploy-compose"
+  short_description: "Use for Docker Compose production deployment: build image, push to registry, apply migrations once, rolling update VM by"
+policy:
+  allow_implicit_invocation: true

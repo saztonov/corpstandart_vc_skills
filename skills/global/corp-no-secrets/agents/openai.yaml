@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-no-secrets"
+  short_description: "Use for all tasks: prevent secrets, PII, tokens, cookies, and presigned URLs from entering code, logs, tests, snapshots,"
+policy:
+  allow_implicit_invocation: true

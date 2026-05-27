@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-debugging"
+  short_description: "Use for bugs and failing tests: reproduce, isolate, form hypotheses, test them, fix, and add regression coverage."
+policy:
+  allow_implicit_invocation: true

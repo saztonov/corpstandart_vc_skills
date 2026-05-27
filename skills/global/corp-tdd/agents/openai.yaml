@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-tdd"
+  short_description: "Use when implementing business logic, auth, DB, jobs, or bugfixes: write a failing test first when practical, then imple"
+policy:
+  allow_implicit_invocation: true

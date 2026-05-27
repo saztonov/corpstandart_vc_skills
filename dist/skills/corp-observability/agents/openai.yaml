@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-observability"
+  short_description: "Use for logs, metrics, Sentry, uptime, dashboards, and alerts using managed/SaaS-first observability."
+policy:
+  allow_implicit_invocation: true

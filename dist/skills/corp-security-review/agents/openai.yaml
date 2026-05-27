@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-security-review"
+  short_description: "Use for high-risk changes: auth, DB, files, email, secrets, deployment, PII, external integrations, or AI-generated code"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-pr-review"
+  short_description: "Use before merging PRs, especially AI-generated changes: scope, tests, migrations, security, docs, rollback, and fake-te"
+policy:
+  allow_implicit_invocation: true

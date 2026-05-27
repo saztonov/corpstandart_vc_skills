@@ -1,0 +1,14 @@
+{
+  "zip": "anthropics-skills-main.zip",
+  "sha256": "1baef97c17479623cdcb232deca49b790c439cdc65298d3d0fdc367ab8c5e87b",
+  "root": "skills-main",
+  "commit": null,
+  "branch_snapshot": "main",
+  "included_skills": [
+    "webapp-testing",
+    "skill-creator"
+  ],
+  "not_found": [
+    "using-git-worktrees"
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-git-worktree"
+  short_description: "Use for parallel tasks across portals or long migrations: create isolated git worktrees, avoid branch switching conflict"
+policy:
+  allow_implicit_invocation: true

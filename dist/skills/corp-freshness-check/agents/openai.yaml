@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-freshness-check"
+  short_description: "Use before adding or upgrading dependencies, runtimes, SDKs, or managed services; verify official docs, changelog, secur"
+policy:
+  allow_implicit_invocation: true

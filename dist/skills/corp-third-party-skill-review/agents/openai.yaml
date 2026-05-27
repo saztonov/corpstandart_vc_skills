@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-third-party-skill-review"
+  short_description: "Use before adopting any external skill from GitHub or marketplaces: audit source, scripts, hooks, network access, licens"
+policy:
+  allow_implicit_invocation: true

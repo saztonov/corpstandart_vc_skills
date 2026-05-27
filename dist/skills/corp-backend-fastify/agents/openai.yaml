@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-backend-fastify"
+  short_description: "Use when writing Fastify backend code in Node.js/TypeScript: routes, validation, auth guards, logging, errors, health ch"
+policy:
+  allow_implicit_invocation: true

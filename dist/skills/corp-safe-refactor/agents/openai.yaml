@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-safe-refactor"
+  short_description: "Use for refactoring without behavior changes: preserve public API, add equivalence checks, keep diff scoped, and avoid u"
+policy:
+  allow_implicit_invocation: true

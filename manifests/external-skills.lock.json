@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-05-27T12:20:19.269485+00:00",
+  "policy": "External skills are included from uploaded branch snapshots. For production reproducibility replace with commit-pinned archives.",
+  "included": {
+    "planning-with-files": {
+      "zip": "planning-with-files-master.zip",
+      "sha256": "3d98df43809e73d28095f0bffa5e49d7b44ba699462bd815be0fc0a2502934a9",
+      "root": "planning-with-files-master",
+      "commit": null,
+      "branch_snapshot": "master",
+      "review_status": "approved-with-wrapper",
+      "active_dist": "dist/skills/planning-with-files",
+      "vendor": "vendor/external/planning-with-files-full"
+    },
+    "anthropics-webapp-testing": {
+      "zip": "anthropics-skills-main.zip",
+      "sha256": "1baef97c17479623cdcb232deca49b790c439cdc65298d3d0fdc367ab8c5e87b",
+      "root": "skills-main",
+      "commit": null,
+      "branch_snapshot": "main",
+      "review_status": "approved-with-wrapper",
+      "active_dist": "dist/skills/webapp-testing",
+      "vendor": "vendor/external/anthropics-skills-selected/webapp-testing"
+    },
+    "anthropics-skill-creator": {
+      "zip": "anthropics-skills-main.zip",
+      "sha256": "1baef97c17479623cdcb232deca49b790c439cdc65298d3d0fdc367ab8c5e87b",
+      "root": "skills-main",
+      "commit": null,
+      "branch_snapshot": "main",
+      "review_status": "approved-with-wrapper",
+      "active_dist": "dist/skills/skill-creator",
+      "vendor": "vendor/external/anthropics-skills-selected/skill-creator"
+    },
+    "mcollina-fastify": {
+      "zip": "mcollina-skills-main.zip",
+      "sha256": "2f5acd441039fa6738c5969ccff8d121bb8c0a98df84561f2ab0e1a7ff17da45",
+      "root": "skills-main",
+      "commit": null,
+      "branch_snapshot": "main",
+      "review_status": "approved-with-wrapper",
+      "active_dist": "dist/skills/fastify-best-practices",
+      "vendor": "vendor/external/mcollina-skills-selected/fastify"
+    },
+    "mcollina-node": {
+      "zip": "mcollina-skills-main.zip",
+      "sha256": "2f5acd441039fa6738c5969ccff8d121bb8c0a98df84561f2ab0e1a7ff17da45",
+      "root": "skills-main",
+      "commit": null,
+      "branch_snapshot": "main",
+      "review_status": "approved-with-wrapper",
+      "active_dist": "dist/skills/node",
+      "vendor": "vendor/external/mcollina-skills-selected/node"
+    },
+    "mcollina-typescript-magician": {
+      "zip": "mcollina-skills-main.zip",
+      "sha256": "2f5acd441039fa6738c5969ccff8d121bb8c0a98df84561f2ab0e1a7ff17da45",
+      "root": "skills-main",
+      "commit": null,
+      "branch_snapshot": "main",
+      "review_status": "approved-with-wrapper",
+      "active_dist": "dist/skills/typescript-magician",
+      "vendor": "vendor/external/mcollina-skills-selected/typescript-magician"
+    },
+    "claude-agentic-framework": {
+      "zip": "claude-agentic-framework-main.zip",
+      "sha256": "1fbec4cca19c7eab88cb99b72038aa797cacf447c4ee7af6e75f8962bf38c4a6",
+      "root": "claude-agentic-framework-main",
+      "commit": null,
+      "branch_snapshot": "main",
+      "review_status": "vendor-full-selected-active",
+      "active_dist_prefix": "dist/skills/agentic-*",
+      "vendor": "vendor/external/claude-agentic-framework-full",
+      "active_selected": [
+        "agentic-debugging",
+        "agentic-test-driven-development",
+        "agentic-refactoring-code",
+        "agentic-data-management",
+        "agentic-dependency-management",
+        "agentic-implementing-code",
+        "agentic-optimizing-code",
+        "agentic-testing",
+        "agentic-data-to-ui",
+        "agentic-security-review",
+        "agentic-threat-modeling",
+        "agentic-application-security",
+        "agentic-identity-access",
+        "agentic-context-management",
+        "agentic-decomposing-tasks",
+        "agentic-documentation",
+        "agentic-designing-apis",
+        "agentic-writing-adrs",
+        "agentic-observability",
+        "agentic-incident-management"
+      ]
+    }
+  },
+  "not_found": {
+    "using-git-worktrees": "Not found in uploaded anthropics-skills-main.zip; keep corporate wrapper corp-git-worktree."
+  },
+  "excluded": {
+    "sequelize-migration-expert": {
+      "reason": "Excluded by decision; not relevant to Drizzle + SQL-first stack."
+    }
+  }
+}

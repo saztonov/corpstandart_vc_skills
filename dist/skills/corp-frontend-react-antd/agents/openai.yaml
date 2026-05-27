@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-frontend-react-antd"
+  short_description: "Use when writing React + TypeScript + Ant Design frontend code: pages, forms, API calls, route guards, Sentry, and presi"
+policy:
+  allow_implicit_invocation: true

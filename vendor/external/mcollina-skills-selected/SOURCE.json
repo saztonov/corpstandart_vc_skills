@@ -1,0 +1,12 @@
+{
+  "zip": "mcollina-skills-main.zip",
+  "sha256": "2f5acd441039fa6738c5969ccff8d121bb8c0a98df84561f2ab0e1a7ff17da45",
+  "root": "skills-main",
+  "commit": null,
+  "branch_snapshot": "main",
+  "included_skills": [
+    "fastify",
+    "node",
+    "typescript-magician"
+  ]
+}

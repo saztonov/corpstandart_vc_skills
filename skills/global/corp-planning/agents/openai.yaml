@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-planning"
+  short_description: "Use for long or multi-step tasks to maintain task_plan.md, findings.md, and progress.md without leaking secrets or PII."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-db-drizzle-postgres"
+  short_description: "Use for Yandex Managed PostgreSQL + Drizzle SQL-first migrations: safe migrations, schema sync, connection budget, and q"
+policy:
+  allow_implicit_invocation: true

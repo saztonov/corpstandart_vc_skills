@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-jobs-outbox"
+  short_description: "Use for PostgreSQL-based jobs and transactional outbox with retries, locks, idempotency, and multi-VM workers."
+policy:
+  allow_implicit_invocation: true

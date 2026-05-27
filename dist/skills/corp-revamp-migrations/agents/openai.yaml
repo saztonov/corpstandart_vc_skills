@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-revamp-migrations"
+  short_description: "Use for large migrations such as Express→Fastify, CRA→Vite, JS→TS, or auth migration: audit, strategy, behavioral equiva"
+policy:
+  allow_implicit_invocation: true

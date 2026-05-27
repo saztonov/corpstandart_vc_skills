@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-05-27T08:25:31.474358+00:00",
+  "skills": [
+    {
+      "name": "corp-task-intake",
+      "category": "global",
+      "description": "Use at the start of any coding task to inspect project structure, detect stack, classify risk, and choose relevant corporate skills."
+    },
+    {
+      "name": "corp-planning",
+      "category": "global",
+      "description": "Use for long or multi-step tasks to maintain task_plan.md, findings.md, and progress.md without leaking secrets or PII."
+    },
+    {
+      "name": "corp-tdd",
+      "category": "global",
+      "description": "Use when implementing business logic, auth, DB, jobs, or bugfixes: write a failing test first when practical, then implement minimal code."
+    },
+    {
+      "name": "corp-debugging",
+      "category": "global",
+      "description": "Use for bugs and failing tests: reproduce, isolate, form hypotheses, test them, fix, and add regression coverage."
+    },
+    {
+      "name": "corp-safe-refactor",
+      "category": "global",
+      "description": "Use for refactoring without behavior changes: preserve public API, add equivalence checks, keep diff scoped, and avoid unrelated rewrites."
+    },
+    {
+      "name": "corp-git-worktree",
+      "category": "global",
+      "description": "Use for parallel tasks across portals or long migrations: create isolated git worktrees, avoid branch switching conflicts, and keep work scoped."
+    },
+    {
+      "name": "corp-freshness-check",
+      "category": "global",
+      "description": "Use before adding or upgrading dependencies, runtimes, SDKs, or managed services; verify official docs, changelog, security advisories, and compatibility."
+    },
+    {
+      "name": "corp-no-secrets",
+      "category": "global",
+      "description": "Use for all tasks: prevent secrets, PII, tokens, cookies, and presigned URLs from entering code, logs, tests, snapshots, prompts, or docs."
+    },
+    {
+      "name": "corp-backend-fastify",
+      "category": "project",
+      "description": "Use when writing Fastify backend code in Node.js/TypeScript: routes, validation, auth guards, logging, errors, health checks."
+    },
+    {
+      "name": "corp-frontend-react-antd",
+      "category": "project",
+      "description": "Use when writing React + TypeScript + Ant Design frontend code: pages, forms, API calls, route guards, Sentry, and presigned upload UI."
+    },
+    {
+      "name": "corp-keycloak-oidc",
+      "category": "project",
+      "description": "Use when integrating a portal with Keycloak/OIDC: redirect login, callback, JWT verification, roles, feature flags, and rollback."
+    },
+    {
+      "name": "corp-user-identity-linking",
+      "category": "project",
+      "description": "Use when linking Keycloak identities to existing portal users so local roles and object permissions are preserved."
+    },
+    {
+      "name": "corp-db-drizzle-postgres",
+      "category": "project",
+      "description": "Use for Yandex Managed PostgreSQL + Drizzle SQL-first migrations: safe migrations, schema sync, connection budget, and query review."
+    },
+    {
+      "name": "corp-postgres-zero-downtime",
+      "category": "project",
+      "description": "Use for production PostgreSQL schema changes requiring rolling-deploy compatibility, concurrent indexes, batch backfills, or destructive changes."
+    },
+    {
+      "name": "corp-jobs-outbox",
+      "category": "project",
+      "description": "Use for PostgreSQL-based jobs and transactional outbox with retries, locks, idempotency, and multi-VM workers."
+    },
+    {
+      "name": "corp-files-presigned-s3",
+      "category": "project",
+      "description": "Use for S3-compatible file upload/download: upload sessions, presigned URLs, object keys, file records, processing jobs, and soft delete."
+    },
+    {
+      "name": "corp-email-ses-postbox",
+      "category": "project",
+      "description": "Use for transactional email: Amazon SES as primary provider, Yandex Postbox as allowed alternative, templates, audit, bounce/complaint handling."
+    },
+    {
+      "name": "corp-observability",
+      "category": "project",
+      "description": "Use for logs, metrics, Sentry, uptime, dashboards, and alerts using managed/SaaS-first observability."
+    },
+    {
+      "name": "corp-testing",
+      "category": "project",
+      "description": "Use to choose and write the right tests: unit, integration, auth, migration, contract, Playwright E2E, smoke, and regression checks."
+    },
+    {
+      "name": "corp-deploy-compose",
+      "category": "project",
+      "description": "Use for Docker Compose production deployment: build image, push to registry, apply migrations once, rolling update VM by VM, health gates, and report."
+    },
+    {
+      "name": "corp-no-neighbor-damage",
+      "category": "project",
+      "description": "Use when changing deployment/runtime on shared VM: ensure a portal deploy cannot affect neighboring portals or Keycloak."
+    },
+    {
+      "name": "corp-security-review",
+      "category": "project",
+      "description": "Use for high-risk changes: auth, DB, files, email, secrets, deployment, PII, external integrations, or AI-generated code."
+    },
+    {
+      "name": "corp-pr-review",
+      "category": "project",
+      "description": "Use before merging PRs, especially AI-generated changes: scope, tests, migrations, security, docs, rollback, and fake-test detection."
+    },
+    {
+      "name": "corp-docs-runbooks",
+      "category": "project",
+      "description": "Use when changing behavior, env, deployment, auth, DB, files, email, or observability: update README, runbooks, env docs, API docs, and rollback notes."
+    },
+    {
+      "name": "corp-fastify-node-ts-expert",
+      "category": "optional",
+      "description": "Use as a wrapper for external Fastify/Node/TypeScript expert skills; corporate standards override external advice."
+    },
+    {
+      "name": "corp-webapp-testing-playwright",
+      "category": "optional",
+      "description": "Use with webapp-testing/Playwright to test React portals, Keycloak login, forms, and presigned upload UI without production credentials or PII."
+    },
+    {
+      "name": "corp-revamp-migrations",
+      "category": "optional",
+      "description": "Use for large migrations such as Express→Fastify, CRA→Vite, JS→TS, or auth migration: audit, strategy, behavioral equivalence, staged rollout."
+    },
+    {
+      "name": "corp-third-party-skill-review",
+      "category": "optional",
+      "description": "Use before adopting any external skill from GitHub or marketplaces: audit source, scripts, hooks, network access, license, pin commit, and define allowed scope."
+    }
+  ],
+  "install_targets": {
+    "claude_user": "~/.claude/skills",
+    "claude_project": ".claude/skills",
+    "codex_user": "~/.agents/skills",
+    "codex_project": ".agents/skills"
+  }
+}

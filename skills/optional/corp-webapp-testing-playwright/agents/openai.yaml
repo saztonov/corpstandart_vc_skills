@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-webapp-testing-playwright"
+  short_description: "Use with webapp-testing/Playwright to test React portals, Keycloak login, forms, and presigned upload UI without product"
+policy:
+  allow_implicit_invocation: true

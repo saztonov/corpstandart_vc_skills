@@ -1,0 +1,5 @@
+interface:
+  display_name: "corp-user-identity-linking"
+  short_description: "Use when linking Keycloak identities to existing portal users so local roles and object permissions are preserved."
+policy:
+  allow_implicit_invocation: true
